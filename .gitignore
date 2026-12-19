@@ -10,3 +10,6 @@ secrets/
 
 # Local playtest artifacts (template builds pulled from Drive)
 builds/
+
+# Cloned third-party REA repository (not part of unity-lab)
+rea/
